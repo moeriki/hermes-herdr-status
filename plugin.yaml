@@ -1,0 +1,18 @@
+name: herdr-desktop-status
+version: 0.1.0
+description: "Gateway-owned OSC 7501 status routed to each local Herdr terminal."
+kind: standalone
+author: moeriki
+license: MIT
+update_url: https://github.com/moeriki/hermes-herdr-status.git
+provides_hooks:
+  - on_session_start
+  - pre_llm_call
+  - pre_approval_request
+  - post_approval_response
+  - on_human_input_request
+  - on_human_input_resolved
+  - on_session_end
+  - on_session_reset
+  - on_session_finalize
+  - on_session_delete
