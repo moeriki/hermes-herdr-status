@@ -69,3 +69,7 @@ The community callback pattern is useful, but directly writing the plugin proces
 Official Hermes documentation: https://hermes-agent.nousresearch.com/docs/
 
 MIT license; see LICENSE.
+
+## Changes
+
+main is protected: changes go through a pull request with one approval. No direct or force push.
